@@ -1,0 +1,235 @@
+:root{
+    --bg: #0f172a;
+    --panel: #111827;
+    --borde: #1f2937;
+    --texto: #e5e7eb;
+    --muted: #9ca3af;
+    --verde: #22c55e;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--texto);
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    background: #020617;
+    border-bottom: 1px solid var(--borde);
+}
+
+.brand{
+    color: var(--verde);
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 1.3rem;
+}
+
+.nav a{
+    color: var(--texto);
+    text-decoration: none;
+    margin-left: 1rem;
+}
+
+.nav a:hover{
+    color: var(--verde);
+}
+
+.contenedor{
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.card{
+    background: var(--panel);
+    border: 1px solid var(--borde);
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+.card h1{ margin-top: 0; }
+
+.acciones{
+    margin-top: 1rem;
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.btn{
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+    background: var(--verde);
+    color: #0b1120;
+    font-weight: bold;
+}
+
+.btn--secundario{
+    background: transparent;
+    border: 1px solid var(--borde);
+    color: var(--texto);
+}
+
+.btn--secundario:hover{
+    border-color: var(--verde);
+    color: var(--verde);
+}
+
+.footer{
+    text-align: center;
+    padding: 1rem;
+    color: var(--muted);
+    border-top: 1px solid var(--borde);
+    margin-top: 2rem;
+}
+.tabs{
+  display: inline-flex;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tab{
+  background: transparent;
+  border: 0;
+  color: var(--texto);
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+}
+
+.tab:hover{
+  color: var(--verde);
+}
+
+.tab--activa{
+  background: #0b1224;
+  color: var(--verde);
+}
+
+.solo-desktop{
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 700px){
+  .solo-desktop{ display:none; }
+}
+
+
+
+
+.logo-cripto{
+  width:34px;
+  height:34px;
+  border-radius:50%;
+}
+
+
+
+
+.precio-cripto{ font-weight:bold; }
+.cambio-cripto{ font-size:0.95rem; }
+.cambio-cripto.pos{ color: #22c55e; }
+.cambio-cripto.neg{ color: #ef4444; }
+
+
+.nav .user {
+  color: #fff;
+  margin-left: 12px;
+  font-weight: 600;
+}
+
+
+
+.btnFav{
+  background: transparent;
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: 10px;
+  padding: 4px 10px;
+  height: 34px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color: #fff;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+
+
+.btnFav:hover{
+  background: rgba(255,255,255,.08);
+}
+
+
+
+
+
+
+/* IZQUIERDA: rank grande + logo */
+.col-izq{
+  display:flex;
+  align-items:center;
+  gap: 10px;
+  min-width: 90px;
+}
+.rank{
+  width: 26px;
+  text-align: right;
+  font-size: 20px;
+  font-weight: 700;
+  opacity: .7;
+}
+
+
+.fila-cripto{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding:0.9rem;
+  border:1px solid var(--borde);
+  border-radius:10px;
+  background:#0b1224;
+}
+
+/* CENTRO */
+.col-centro{
+  flex:1;
+  text-align:left;
+}
+
+.nombre-cripto{
+  font-weight:800;
+  font-size:1.1rem;
+  line-height:1.1;
+}
+
+.simbolo-inline{
+  font-weight:600;
+  opacity:.75;
+  font-size:1rem;
+  margin-left:6px;
+}
+
+/* DERECHA */
+.col-der{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:12px;
+  min-width:260px;
+  text-align:right;
+}
+
+
